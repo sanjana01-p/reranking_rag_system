@@ -62,5 +62,5 @@ def ingest_pdf(file_path,file_category):
     
         
 if __name__ == "__main__":
-    ingest_pdf("data/HR_Support_Desk_KnowledgeBase.pdf","hr_support_desk")
-    # ingest_pdf("data/RIL-Media-Release-RIL-Q2-FY2024-25-Financial-and-Operational-Performance.pdf","hr_support_desk")
+    ingest_pdf("data\HR_Knowledge_Base_2025.pdf","hr_support_desk")
+    ingest_pdf("data\HR_Knowledge_Base_2026.pdf","hr_support_desk")

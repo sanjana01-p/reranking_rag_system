@@ -4,7 +4,8 @@ from src.api.v1.services.query_service import query_documents
 
 router = APIRouter()
 
-@router.post("/query",response_model=QueryResponse)
+@router.post("/query")
 def query_endpoint(request: QueryRequest):
-    results= query_documents(request.query,request.k)
-    return QueryResponse(query=request.query, retrieved_results=results)
+    docs = query_documents(request.query)
+
+    return docs

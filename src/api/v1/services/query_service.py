@@ -1,8 +1,4 @@
-from src.core.db import get_vector_store
+from src.api.v1.agents.agent import run_vector_search_agent
 
-def query_documents(query: str, k: int = 5) -> list[dict]:
-
-   # vector — long natural-language question
-   vector_store = get_vector_store()
-   docs = vector_store.similarity_search(query, k=k)
-   return [{"content": doc.page_content, "metadata": doc.metadata} for doc in docs]
+def query_documents(query: str):
+    return run_vector_search_agent(query=query)
